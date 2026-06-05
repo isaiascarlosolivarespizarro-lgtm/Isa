@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">Pasajero</string>
+
+    <!-- Welcome / Auth -->
+    <string name="welcome_title">Bienvenido a Pasajero</string>
+    <string name="welcome_subtitle">Tu viaje, a un toque de distancia</string>
+    <string name="sign_in_google">Continuar con Google</string>
+    <string name="signing_in">Iniciando sesión…</string>
+    <string name="demo_mode_notice">Modo DEMO — sin backend real</string>
+
+    <!-- Map / Main -->
+    <string name="where_to">¿A dónde vas?</string>
+    <string name="center_location">Centrar ubicación</string>
+    <string name="sos">SOS</string>
+    <string name="menu">Menú</string>
+    <string name="my_location">Mi ubicación</string>
+
+    <!-- Destination sheet -->
+    <string name="origin_hint">Origen</string>
+    <string name="destination_hint">Destino</string>
+    <string name="search_places">Buscar lugar…</string>
+    <string name="recent_places">Recientes</string>
+
+    <!-- Trip -->
+    <string name="distance_format">%1$s km</string>
+    <string name="duration_format">%1$d min</string>
+    <string name="nearby_drivers">Conductores cercanos</string>
+    <string name="choose_driver">Elegir conductor</string>
+    <string name="auto_select">Selección automática</string>
+    <string name="confirm_trip">Confirmar viaje</string>
+    <string name="eta_format">%1$d min</string>
+    <string name="arrives_in">Llega en %1$d min</string>
+    <string name="cancel_trip">Cancelar viaje</string>
+
+    <!-- Trip states -->
+    <string name="state_searching">Buscando conductor…</string>
+    <string name="state_assigned">Conductor asignado</string>
+    <string name="state_on_the_way">Conductor en camino</string>
+    <string name="state_arrived">Tu conductor llegó</string>
+    <string name="state_in_progress">Viaje en curso</string>
+    <string name="state_completed">Viaje finalizado</string>
+    <string name="trip_completed_thanks">¡Gracias por viajar con Pasajero!</string>
+    <string name="finish">Finalizar</string>
+
+    <!-- Misc -->
+    <string name="loading">Cargando…</string>
+    <string name="location_permission_rationale">Necesitamos tu ubicación para mostrar el mapa y calcular tu viaje.</string>
+    <string name="grant_permission">Conceder permiso</string>
+</resources>
